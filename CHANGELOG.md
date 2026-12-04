@@ -1,3 +1,12 @@
+## [1.3.8](https://github.com/Pradumnasaraf/Botchain/compare/v1.3.7...v1.3.8) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** use GITHUB_TOKEN for releases and start publish workflows directly ([#30](https://github.com/Pradumnasaraf/Botchain/issues/30)) ([7f5801e](https://github.com/Pradumnasaraf/Botchain/commit/7f5801ed965fd194ea38e9a71aa0aff063107ee3))
+
+
+
 ## [1.3.7](https://github.com/Pradumnasaraf/Botchain/compare/v1.3.6...v1.3.7) (2026-07-16)
 
 
@@ -31,15 +40,6 @@
 ### Bug Fixes
 
 * docker-compose.yml ([ca90ab3](https://github.com/Pradumnasaraf/Botchain/commit/ca90ab326b5d4fe7c932ff4290f95cb794a30875))
-
-
-
-## [1.3.3](https://github.com/Pradumnasaraf/Botchain/compare/v1.3.2...v1.3.3) (2023-03-08)
-
-
-### Bug Fixes
-
-* Dockerfile ([95a9035](https://github.com/Pradumnasaraf/Botchain/commit/95a9035b36ed62b8ed2dc1b4e33d9007da186112))
 
 
 
